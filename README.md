@@ -18,6 +18,12 @@ Game Designer and Unity Developer, currently a third-year Digital Game Design st
 - **Tools:** Git, GitHub, Git LFS, Trello, itch.io, Sketchfab
 - **Soft Skills:** Leadership, Team Communication, Group Facilitation, Improvisation, Creative Problem Solving, Collaborative Storytelling, Adaptability, Conflict Resolution, Reading and Responding to Player Feedback
 
+## Languages
+
+- **Turkish:** Native
+- **English:** Advanced (C1)
+- **Japanese:** Beginner (A1)
+
 ## Experience
 
 ### Organizing Committee Member – Doga Jam 2026
