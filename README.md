@@ -3,7 +3,7 @@
 **Email:** leshkamber@gmail.com
 **GitHub:** [github.com/Leshkamber](https://github.com/Leshkamber)
 **itch.io:** [leshkamber.itch.io](https://leshkamber.itch.io)
-**Location:** Kahramanmaraş, Türkiye
+**Location:** Türkiye
 
 ## Summary
 
